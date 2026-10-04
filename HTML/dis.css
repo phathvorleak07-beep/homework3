@@ -1,0 +1,29 @@
+div{
+    position: relative;
+    top :30px;
+    left: 20;
+    border: 1px solid red;
+    padding: 10px;
+}
+.parent{
+    position: relative;
+    border: 1px solid red;
+    padding: 20px;
+}
+.child{
+    position: relative;
+        top: 30px;
+        left: 20;
+        border: 1px solid red;
+        padding: 10px;
+}
+div{
+position: relative;
+    top: 0;
+    left: 0;
+   width: 100%;
+  background-color: aliceblue;
+  padding: 10px;
+  text-align: center;
+   
+}
